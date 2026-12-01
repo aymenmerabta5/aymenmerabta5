@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Aymen Merabta — Full-stack engineer and applied AI builder" width="100%" />
-</div>
-
 <p align="center">
   <a href="https://aymen-merabta.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
